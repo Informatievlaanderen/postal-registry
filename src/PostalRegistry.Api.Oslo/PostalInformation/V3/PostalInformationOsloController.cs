@@ -396,7 +396,8 @@ namespace PostalRegistry.Api.Oslo.PostalInformation.V3
 
             var gemeente = new PostinfoToegekendAanGemeente
             {
-                Id = OsloNamespaces.Gemeente.ToPuri(nisCode!),
+                Id = OsloNamespaces.Gemeente.ToPuri(nisCode),
+                ObjectId = nisCode,
                 Detail = new Uri(string.Format(gemeenteDetailUrl, nisCode)),
                 Gemeentenaam = new Gemeentenaam
                 {

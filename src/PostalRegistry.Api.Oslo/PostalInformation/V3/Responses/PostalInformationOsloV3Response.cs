@@ -38,7 +38,7 @@ namespace PostalRegistry.Api.Oslo.PostalInformation.V3.Responses
 
         /// <summary>
         /// De hyperlinks die gerelateerd zijn aan de postinfo.
-        /// </summary>        
+        /// </summary>
         [JsonProperty("_links", Required = Required.Default, DefaultValueHandling = DefaultValueHandling.Ignore, Order = 99)]
         public PostalInformationOsloV3ResponseLinks? Links { get; set; }
 
@@ -167,6 +167,7 @@ namespace PostalRegistry.Api.Oslo.PostalInformation.V3.Responses
             var gemeente = new PostinfoToegekendAanGemeente
             {
                 Id = OsloNamespaces.Gemeente.ToPuri("31005"),
+                ObjectId = "31005",
                 Detail = new Uri(string.Format(_responseOptions.GemeenteDetailUrl, "31005")),
                 Gemeentenaam = new Gemeentenaam
                 {
