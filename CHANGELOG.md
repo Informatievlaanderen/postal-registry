@@ -1,3 +1,10 @@
+## [7.2.7](https://github.com/informatievlaanderen/postal-registry/compare/v7.2.6...v7.2.7) (2026-12-01)
+
+
+### Bug Fixes
+
+* bump common + oslo detail fix ([00e31e5](https://github.com/informatievlaanderen/postal-registry/commit/00e31e5e29c9293ba2a75d1b20683077367c94a4))
+
 ## [7.2.6](https://github.com/informatievlaanderen/postal-registry/compare/v7.2.5...v7.2.6) (2026-10-28)
 
 
