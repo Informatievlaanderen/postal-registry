@@ -1,3 +1,10 @@
+## [7.2.8](https://github.com/informatievlaanderen/postal-registry/compare/v7.2.7...v7.2.8) (2026-12-03)
+
+
+### Bug Fixes
+
+* **oslo:** PostInfo to Postinfo ([d0961ff](https://github.com/informatievlaanderen/postal-registry/commit/d0961ff25af73292b433034efa69c90c4facce06))
+
 ## [7.2.7](https://github.com/informatievlaanderen/postal-registry/compare/v7.2.6...v7.2.7) (2026-12-01)
 
 
