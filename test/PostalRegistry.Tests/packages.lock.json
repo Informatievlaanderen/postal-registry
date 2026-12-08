@@ -371,8 +371,8 @@
       },
       "Datadog.Trace": {
         "type": "Transitive",
-        "resolved": "3.45.0",
-        "contentHash": "X9pNQFNLdElEAvJv/rNDnqjivFIChAAdMbq13QqdPVIy9eykkRYEpP/MZus21WxW1XhxG/h/735F/UVDWbi3+w=="
+        "resolved": "3.60.0",
+        "contentHash": "rpIteOROnMlznvRBSGaTb/3yuukkMB8xdJz4YM6GevX0+XQghOJkCU+2Xljx+ky7e5vOwTArkH8agAfqfVo5tw=="
       },
       "Fare": {
         "type": "Transitive",
@@ -1289,7 +1289,7 @@
           "Be.Vlaanderen.Basisregisters.EventHandling.Autofac": "[7.1.0, )",
           "Be.Vlaanderen.Basisregisters.GrAr.Legacy": "[26.4.0, )",
           "Be.Vlaanderen.Basisregisters.ProjectionHandling.SqlStreamStore.Autofac": "[16.0.0, )",
-          "Datadog.Trace.Bundle": "[3.45.0, )",
+          "Datadog.Trace.Bundle": "[3.60.0, )",
           "PostalRegistry": "[1.0.0, )",
           "PostalRegistry.Infrastructure": "[1.0.0, )"
         }
@@ -1600,11 +1600,11 @@
       },
       "Datadog.Trace.Bundle": {
         "type": "CentralTransitive",
-        "requested": "[3.45.0, )",
-        "resolved": "3.45.0",
-        "contentHash": "ax3lAy2poa1SRgxkMXUpQaCe2vl/Kf0DnopfIltXyRw6o6TSkChFB4Rj9JO3K41Od6A5oMLuf4tMhrCdRRUdfg==",
+        "requested": "[3.60.0, )",
+        "resolved": "3.60.0",
+        "contentHash": "ClPQopprgIyvGBiP99s+ihKCt2iVsOGAQpxVNSfnljmMxXRQFiA4GBWCMmtMPICyQTTIPc16cPwpzWQZ4jdT1A==",
         "dependencies": {
-          "Datadog.Trace": "3.45.0"
+          "Datadog.Trace": "3.60.0"
         }
       },
       "Destructurama.JsonNet": {
