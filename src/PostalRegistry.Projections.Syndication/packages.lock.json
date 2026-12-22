@@ -146,11 +146,11 @@
       },
       "Datadog.Trace.Bundle": {
         "type": "Direct",
-        "requested": "[3.45.0, )",
-        "resolved": "3.45.0",
-        "contentHash": "ax3lAy2poa1SRgxkMXUpQaCe2vl/Kf0DnopfIltXyRw6o6TSkChFB4Rj9JO3K41Od6A5oMLuf4tMhrCdRRUdfg==",
+        "requested": "[3.61.1, )",
+        "resolved": "3.61.1",
+        "contentHash": "MqZApRpMg2K0Og8iTLV9ifgFoRJAKOEj2S5AnlDurEcwAdjku4my6DqGg8aibKsvwxGVrdMjcmPyyv1qMfwnfg==",
         "dependencies": {
-          "Datadog.Trace": "3.45.0"
+          "Datadog.Trace": "3.61.1"
         }
       },
       "Destructurama.JsonNet": {
@@ -415,8 +415,8 @@
       },
       "Datadog.Trace": {
         "type": "Transitive",
-        "resolved": "3.45.0",
-        "contentHash": "X9pNQFNLdElEAvJv/rNDnqjivFIChAAdMbq13QqdPVIy9eykkRYEpP/MZus21WxW1XhxG/h/735F/UVDWbi3+w=="
+        "resolved": "3.61.1",
+        "contentHash": "dC65tMqwckjGrmPyV9e9JJrwnlQ43mFJ0PazHOAKkXY/37OFoWZESxDkLqMkXEleaJQ0newQ+BZ4p+8cLKSMKA=="
       },
       "FluentValidation": {
         "type": "Transitive",
